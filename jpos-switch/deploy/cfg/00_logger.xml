@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Logger configuration - loaded first (00_ prefix)
+    All jPOS components log through this central logger.
+-->
+<logger name="Q2" class="org.jpos.util.Logger">
+    <log-listener class="org.jpos.util.SimpleLogListener"/>
+    <log-listener class="org.jpos.util.RotateLogListener">
+        <property name="file"     value="log/switch.log"/>
+        <property name="window"   value="86400"/>   <!-- rotate daily -->
+        <property name="copies"   value="30"/>       <!-- keep 30 days -->
+        <property name="maxsize"  value="104857600"/> <!-- 100MB max -->
+    </log-listener>
+</logger>

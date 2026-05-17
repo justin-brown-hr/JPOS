@@ -1,0 +1,4 @@
+// Common module - shared utilities, constants, base classes
+dependencies {
+    implementation "org.jpos:jpos:${rootProject.ext.jposVersion}"
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - CardServiceTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>CardServiceTest</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/org.jpos.jswitch.card.service.html">org.jpos.jswitch.card.service</a> &gt; CardServiceTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">11</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.102s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">blockCard_activeCard_becomesBlocked()</td>
+<td class="success">0.002s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">findByPan_activeCard_returnsCard()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">findByPan_blockedCard_returnsBlockedStatus()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">findByPan_expiredCard_isExpired()</td>
+<td class="success">0.006s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">findByPan_unknownPan_returnsEmpty()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">issueCard_newCard_isActiveAndStored()</td>
+<td class="success">0.006s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">recordPinFailure_oneFailure_decrementsTries()</td>
+<td class="success">0.075s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">recordPinFailure_threeFailures_blocksCard()</td>
+<td class="success">0.002s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">unblockCard_blockedCard_becomesActive()</td>
+<td class="success">0.002s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">unblockCard_expiredCard_returnsFalse()</td>
+<td class="success">0.003s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">updatePinOffset_validCard_updatesAndResetsTries()</td>
+<td class="success">0.003s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>22:53:17.408 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+22:53:17.416 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- PIN failure for: 550000******5559 - tries remaining: 2
+22:53:17.427 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+22:53:17.429 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- Cannot unblock expired card: 411111******9999
+22:53:17.431 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+22:53:17.432 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- Card blocked: 550000******5559 reason: BLOCKED
+22:53:17.432 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- Card unblocked: 550000******5559
+22:53:17.435 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+22:53:17.437 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+22:53:17.438 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- Card not found: 999999****9999
+22:53:17.445 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+22:53:17.445 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- PIN failure for: 411111******1111 - tries remaining: 2
+22:53:17.445 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- PIN failure for: 411111******1111 - tries remaining: 1
+22:53:17.445 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- Card auto-blocked after PIN failures: 411111******1111
+22:53:17.447 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+22:53:17.455 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+22:53:17.456 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- Card blocked: 411111******1111 reason: LOST
+22:53:17.461 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+22:53:17.461 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- PIN failure for: 411111******1111 - tries remaining: 2
+22:53:17.462 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- PIN offset updated for: 411111******1111
+22:53:17.464 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+22:53:17.468 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- Card issued: 400000******0001 account: ACC-TEST product: VISA_DEBIT
+22:53:17.470 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 8.7</a> at May 17, 2026, 10:53:17 PM</p>
+</div>
+</div>
+</body>
+</html>

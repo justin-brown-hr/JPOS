@@ -1,0 +1,26 @@
+y22:53:17.408 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+„22:53:17.416 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- PIN failure for: 550000******5559 - tries remaining: 2
+y22:53:17.427 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+{22:53:17.429 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- Cannot unblock expired card: 411111******9999
+y22:53:17.431 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+|22:53:17.432 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- Card blocked: 550000******5559 reason: BLOCKED
+n22:53:17.432 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- Card unblocked: 550000******5559
+y22:53:17.435 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+y22:53:17.437 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+l22:53:17.438 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- Card not found: 999999****9999
+y22:53:17.445 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+„22:53:17.445 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- PIN failure for: 411111******1111 - tries remaining: 2
+„22:53:17.445 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- PIN failure for: 411111******1111 - tries remaining: 1
+„22:53:17.445 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- Card auto-blocked after PIN failures: 411111******1111
+y22:53:17.447 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+	y22:53:17.455 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+	y22:53:17.456 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- Card blocked: 411111******1111 reason: LOST
+
+y22:53:17.461 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+
+„22:53:17.461 [Test worker] WARN org.jpos.jswitch.card.service.CardService -- PIN failure for: 411111******1111 - tries remaining: 2
+
+v22:53:17.462 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- PIN offset updated for: 411111******1111
+y22:53:17.464 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards
+‘22:53:17.468 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- Card issued: 400000******0001 account: ACC-TEST product: VISA_DEBIT
+y22:53:17.470 [Test worker] INFO org.jpos.jswitch.card.service.CardService -- CardService initialized with 4 sample cards

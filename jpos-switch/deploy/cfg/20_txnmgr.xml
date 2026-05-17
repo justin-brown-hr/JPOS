@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    TransactionManager - the core of the switch pipeline.
+    This is the JPTS equivalent: each incoming transaction
+    flows through the participant chain in order.
+
+    Participants run in sequence; any ABORT stops the chain
+    and triggers abort() on all previously prepared participants.
+-->
+<txnmgr class="org.jpos.transaction.TransactionManager"
+        logger="Q2"
+        name="TXNMGR">
+
+    <property name="queue"         value="TXNMGR"/>
+    <property name="sessions"      value="10"/>
+    <property name="max-sessions"  value="50"/>
+    <property name="debug"         value="true"/>
+
+    <!-- ── Participant Chain ──────────────────────────────────────── -->
+
+    <!-- 1. Validate and prepare the context -->
+    <participant class="org.jpos.jswitch.txn.participants.PrepareContext" logger="Q2"/>
+
+    <!-- 2. Look up card details (populates CTX_CARD) -->
+    <participant class="org.jpos.jswitch.card.participants.CardLookup" logger="Q2">
+        <property name="timeout" value="5000"/>
+    </participant>
+
+    <!-- 3. Verify PIN via HSM (Thales PayShield 9k) -->
+    <participant class="org.jpos.jswitch.hsm.VerifyPIN" logger="Q2">
+        <property name="hsm-name" value="PAYSHIELD"/>
+        <property name="skip-if-no-pin" value="true"/>
+    </participant>
+
+    <!-- 4. Authorize the transaction -->
+    <participant class="org.jpos.jswitch.txn.participants.Authorize" logger="Q2">
+        <property name="stand-in-limit" value="5000"/>
+    </participant>
+
+    <!-- 5. Send response back to acquirer -->
+    <participant class="org.jpos.jswitch.txn.participants.SendResponse" logger="Q2"/>
+
+</txnmgr>

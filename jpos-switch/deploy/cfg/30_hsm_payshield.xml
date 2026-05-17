@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Thales PayShield 9000 HSM connection.
+    Uses jPOS ThalesSecurityModule (or compatible HSM QBean).
+
+    Update host/port to match your PayShield network address.
+    LMK variant and key scheme must match your HSM configuration.
+-->
+<hsm class="org.jpos.security.jceadapter.JCESecurityModule"
+     logger="Q2"
+     name="PAYSHIELD">
+
+    <property name="provider"    value="SunJCE"/>
+    <!-- For real Thales integration, use ThalesSecurityModule class:
+    <property name="host"        value="192.168.1.100"/>
+    <property name="port"        value="1500"/>
+    <property name="timeout"     value="10000"/>
+    <property name="lmk-scheme"  value="VARIANT"/>
+    -->
+</hsm>

@@ -1,0 +1,7 @@
+// HSM Integration module - Thales PayShield 9000 support
+dependencies {
+    implementation project(':modules:common')
+    implementation project(':modules:card-manager')
+    implementation "org.jpos:jpos:${rootProject.ext.jposVersion}"
+    implementation "org.slf4j:slf4j-api:${rootProject.ext.slf4jVersion}"
+}

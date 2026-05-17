@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Acquirer-side channel - listens for incoming transactions
+    from terminals/acquirer hosts on port 10000.
+
+    Uses ISO 8583 with ASCII header (4-byte length prefix).
+    Swap packager to match your network's spec.
+-->
+<server class="org.jpos.q2.iso.QServer" logger="Q2" name="acquirer-server">
+    <attr name="port">10000</attr>
+    <attr name="minSessions">2</attr>
+    <attr name="maxSessions">100</attr>
+
+    <channel class="org.jpos.iso.channel.NACChannel"
+             logger="Q2"
+             packager="org.jpos.iso.packager.ISO87APackager">
+        <property name="timeout"    value="300000"/>
+        <property name="keep-alive" value="true"/>
+    </channel>
+
+    <request-listener class="org.jpos.iso.IncomingListener" logger="Q2">
+        <property name="queue" value="TXNMGR"/>
+        <property name="ctx.REQUEST" value="REQUEST"/>
+    </request-listener>
+</server>

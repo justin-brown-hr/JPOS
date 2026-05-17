@@ -1,0 +1,55 @@
+// ============================================================
+// jPOS-EE Switch Project - Root Build File
+// Covers: JPTS-like Transaction Switch + JCard-like Card Manager
+// ============================================================
+
+plugins {
+    id 'java'
+}
+
+ext {
+    jposVersion       = '2.1.9'
+    jposEEVersion     = '2.2.8'
+    slf4jVersion      = '2.0.13'
+    logbackVersion    = '1.5.6'
+    hibernateVersion  = '6.5.2.Final'
+    h2Version         = '2.2.224'
+    junitVersion      = '5.10.3'
+}
+
+allprojects {
+    group   = 'org.jpos.switch'
+    version = '1.0.0-SNAPSHOT'
+
+    repositories {
+        mavenCentral()
+        maven { url 'https://jpos.org/maven' }
+    }
+}
+
+subprojects {
+    apply plugin: 'java'
+    apply plugin: 'java-library'
+
+    java {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+
+    dependencies {
+        // jPOS core
+        implementation "org.jpos:jpos:${jposVersion}"
+
+        // Logging
+        implementation "org.slf4j:slf4j-api:${slf4jVersion}"
+        runtimeOnly    "ch.qos.logback:logback-classic:${logbackVersion}"
+
+        // Testing
+        testImplementation "org.junit.jupiter:junit-jupiter-api:${junitVersion}"
+        testRuntimeOnly    "org.junit.jupiter:junit-jupiter-engine:${junitVersion}"
+    }
+
+    test {
+        useJUnitPlatform()
+    }
+}

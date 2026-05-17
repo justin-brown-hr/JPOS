@@ -1,0 +1,6 @@
+rootProject.name = 'jpos-switch'
+
+include 'modules:common'
+include 'modules:txn-switch'
+include 'modules:card-manager'
+include 'modules:hsm-integration'

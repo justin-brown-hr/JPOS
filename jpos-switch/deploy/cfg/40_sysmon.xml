@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    SystemMonitor - logs system health every 60 seconds.
+    Shows thread counts, memory, uptime, and component status.
+    Essential for production monitoring.
+-->
+<sysmon class="org.jpos.q2.qbean.SystemMonitor" logger="Q2" name="sysmon">
+    <property name="period"          value="60"/>
+    <property name="show-threads"    value="true"/>
+    <property name="show-memory"     value="true"/>
+    <property name="show-components" value="true"/>
+</sysmon>

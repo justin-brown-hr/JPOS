@@ -1,0 +1,9 @@
+// Card Manager module - JCard-like card lifecycle management
+dependencies {
+    implementation project(':modules:common')
+    implementation "org.jpos:jpos:${rootProject.ext.jposVersion}"
+    implementation "org.slf4j:slf4j-api:${rootProject.ext.slf4jVersion}"
+    // JPA for card data persistence
+    implementation "org.hibernate.orm:hibernate-core:${rootProject.ext.hibernateVersion}"
+    runtimeOnly    "com.h2database:h2:${rootProject.ext.h2Version}" // swap for PostgreSQL in prod
+}
